@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guptap504.github.io/sitemap.xml
-Sitemap: https://guptap504.github.io/patrapdf/sitemap.xml
+Sitemap: https://prashgu.pt/sitemap.xml
