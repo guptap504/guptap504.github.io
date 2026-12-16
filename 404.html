@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | Prashant Gupta</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("pg-theme");
+        if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/" aria-label="Prashant Gupta, homepage">
+        <span class="brand-name">Prashant Gupta</span>
+        <span class="brand-handle">@guptap504</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="masthead" aria-labelledby="not-found-title">
+      <p class="masthead-kicker">404 · Page Not Found</p>
+      <h1 id="not-found-title" class="masthead-title">That page doesn’t exist.</h1>
+      <p class="masthead-bio">
+        Head back to the <a href="/">homepage</a>, or visit one of the hosted open-source projects below.
+      </p>
+
+      <div class="contact-strip" aria-label="Quick destinations" style="margin-top: 20px;">
+        <a class="contact-link" href="/">← guptap504.github.io</a>
+        <a class="contact-link" href="https://guptap504.github.io/tessera/">Tessera</a>
+        <a class="contact-link" href="https://guptap504.github.io/patrapdf/">PatraPDF</a>
+        <a class="contact-link" href="https://guptap504.github.io/mlx-dictate/">MLX Dictate</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
