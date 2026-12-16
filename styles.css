@@ -159,24 +159,83 @@ img {
 .brand {
   display: inline-flex;
   align-items: baseline;
-  gap: 8px;
   margin-right: auto;
+  padding: 3px 0 5px;
   text-decoration: none;
   white-space: nowrap;
 }
 
-.brand-name {
+.brand-wordmark {
+  display: inline-flex;
+  align-items: baseline;
   font-family: var(--font-serif);
-  font-size: 1.1rem;
+  font-size: 1.18rem;
   font-weight: 500;
-  letter-spacing: -0.01em;
-  color: var(--ink);
+  letter-spacing: -0.018em;
+  line-height: 1.1;
+  font-kerning: normal;
 }
 
-.brand-handle {
+.brand-domain {
+  color: var(--ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-skip-ink: auto;
+  text-decoration-color: var(--rule-strong);
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.brand-dot {
+  color: var(--accent);
+  font-weight: 600;
+  padding: 0 0.012em;
+  transition: opacity 160ms ease;
+}
+
+.brand-slash {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--ink-muted);
+  font-size: 0.8em;
+  font-weight: 400;
+  color: var(--accent);
+  opacity: 0.85;
+  margin: 0 0.04em 0 0.06em;
+  transform: translateY(-0.02em);
+  transition: opacity 160ms ease;
+}
+
+.brand-tail {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ink-secondary);
+  letter-spacing: 0;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: transparent;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.brand:hover .brand-domain,
+.brand:focus-visible .brand-domain {
+  text-decoration-color: var(--accent);
+}
+
+.brand:hover .brand-tail,
+.brand:focus-visible .brand-tail {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+}
+
+.brand:hover .brand-dot,
+.brand:focus-visible .brand-dot {
+  opacity: 0.45;
+}
+
+.brand:hover .brand-slash,
+.brand:focus-visible .brand-slash {
+  opacity: 0.4;
 }
 
 .site-nav {
@@ -718,10 +777,6 @@ img {
 @media (max-width: 460px) {
   body {
     font-size: 15.75px;
-  }
-
-  .brand-handle {
-    display: none;
   }
 
   .contact-strip {
